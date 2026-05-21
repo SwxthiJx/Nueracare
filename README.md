@@ -155,20 +155,14 @@ Improve documentation
 ---
 
 👥 Authors
+Swathi Jayadevan
 
-Umarul Farooq Asan 
 
 
 
 
 ---
 
-📬 Contact
 
-For queries or collaboration:
-
-Email: umarulfarooqasan@gmail.com
-
-GitHub: https://github.com/0marasan
 
 
